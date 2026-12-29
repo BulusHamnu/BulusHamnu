@@ -35,21 +35,6 @@ Open to backend-focused opportunities, collaborations, and interesting projects.
 <br>
 <br>
 
-## 🅰️ Features Projects
-
-<!-- PROJECTS START -->
-
-<a href="https://github.com/BulusHamnu/siwel-beats-app.git"><img src="https://svg-projects-card.onrender.com/api/BulusHamnu/repos/siwel-beats-app?theme=warm" alt="Siwel Beats App" style="margin-right:35px;"/></a>
-<a href="https://github.com/BulusHamnu/true-love-app-backend.git"><img src="https://svg-projects-card.onrender.com/api/BulusHamnu/repos/true-love-backend-nodejs?theme=dark" alt="true-love-app-backend" style="margin-right:35px;"/></a>
-<a href="https://github.com/BulusHamnu/readme-svg-projects-card.git"><img src="https://svg-projects-card.onrender.com/api/BulusHamnu/repos/readme-svg-projects-card?theme=light" alt="readme-svg-projects-card" style="margin-right:35px;"/></a>
-<a href="https://github.com/BulusHamnu/Demi-Tasks.git"><img src="https://svg-projects-card.onrender.com/api/BulusHamnu/repos/Demi-Tasks?theme=cool" alt="Demi-Tasks" style="margin-right:35px;"/></a>
-
-<!-- PROJECTS END -->
-
-<br> 
-<br> 
-<br>
-
 ## 📊 GitHub Stats
 
 ![Bulus Hamnu GitHub Stats](https://github-readme-stats.vercel.app/api?username=BulusHamnu&show_icons=true&theme=radical)
